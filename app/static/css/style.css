@@ -1,0 +1,337 @@
+* {
+    box-sizing: border-box;
+}
+
+.nav-bar {
+    position: fixed;
+    height: 40px;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #1e293b;
+    /* apna color */
+    padding: 10px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+nav a {
+    font-size: 20px;
+    color: aliceblue;
+}
+
+.register-btn {
+    display: inline-block;
+    margin-top: 25px;
+    margin-left: 6px;
+    text-decoration: none;
+}
+
+.foot-container {
+    background-color: #1e293b;
+    color: aliceblue;
+    width: 100%;
+    text-align: center;
+    padding: 1px 0;
+
+}
+
+.register-group {
+    display: flex;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.register-group label {
+    text-align: center;
+    width: 90px;
+}
+
+.register-group input {
+    width: 200px;
+    padding: 5px;
+}
+
+.btn-reg {
+    display: block;
+    justify-content: center;
+    margin: 20px 10vw;
+    gap: 10px;
+    padding: 6px 15px;
+    cursor: pointer;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: url("/static/images/bp.webp") no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.container {
+    flex: 1;
+    padding-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.flash-wrapper {
+  margin-bottom: 15px; /* card ke upar gap */
+}
+.flash {
+  padding: 10px 20px;
+  margin: 15px auto;   /* center horizontally */
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+  width: fit-content;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+.gapping{
+    display: flex;
+    gap:14px;
+}
+.btn-small{
+    size: 10px;
+}
+
+
+.card{
+    display: flex;
+    justify-content: center;
+}
+
+
+/* Main login card */
+.login-card {
+    width: 750px;
+    max-width: 90%;
+    margin: 20px auto;
+    background: #0f172a;
+    border-radius: 15px;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    max-height: 70vh;
+}
+
+.register-box{
+    width: 400px;
+    margin: 35px auto;
+    background: #0f172a;
+    border-radius: 15px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;  
+    align-items: center;
+}
+/* Left side form */
+.login-left{
+    width: 50%;
+    padding: 25px;
+    color: white;
+}
+
+.login-left h1 {
+    margin-bottom: 10px;
+}
+
+.login-left p {
+    margin-bottom: 20px;
+    color: #cbd5e1;
+}
+
+/* Input styling */
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #475569;
+    background: transparent;
+    color: white;
+}
+
+/* Button */
+.btn{
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(45deg, #7c3aed, #3b82f6);
+    color: white;
+    cursor: pointer;
+}
+
+/* Right side design */
+.login-right {
+    width: 50%;
+    background: linear-gradient(135deg, #2563eb, #9333ea);
+    display: flex;
+    color: white;
+    font-size: 24px;
+}
+
+image{
+    width:100%;
+    height:100%
+}
+
+
+.register-left{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding: 40px;
+    color: white;
+    align-items: center;
+}
+
+.btn-reg{
+    width: auto;           /* auto width */
+    min-width: 160px;       /* decent size */
+    padding: 10px 30px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(45deg, #7c3aed, #3b82f6);
+    color: white;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;      /* center inside card */
+}
+
+
+/* Task Box */
+.task-box {
+    width: 750px;
+    margin: 30px auto;
+    background: #0f172a;
+    padding: 20px 25px;
+    border-radius: 15px;
+    color: white;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* Top bar (title + form) */
+.task-bar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Add Task Form */
+.task-form {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    width: 100%;
+}
+
+.task-form input {
+    width: 250px;
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+
+/* Table Layout */
+.task-table {
+    width: 100%;
+    border-collapse: separate;     /* important for gap */
+    border-spacing: 0 12px;         /* row gap */
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Header style */
+.task-table thead tr th {
+    padding: 10px 15px;
+    background: #1e293b;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* Row style */
+.task-table tbody tr td {
+    padding: 10px 15px;
+    background: #020617;
+    border-radius: 8px;
+}
+
+/* Column gap (extra spacing effect) */
+.task-table td:not(:last-child),
+.task-table th:not(:last-child) {
+    margin-right: 10px;
+}
+
+/* Status badge */
+.badge {
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Status colors */
+.badge.pending {
+    background: #facc15;
+    color: black;
+}
+
+.badge.working {
+    background: #3b82f6;
+    color: white;
+}
+
+.badge.done {
+    background: #22c55e;
+    color: black;
+}
+
+/* Buttons in table */
+.btn-small {
+    padding: 5px 14px;
+    border-radius: 15px;
+    border: none;
+    background: #22c55e;
+    color: black;
+    cursor: pointer;
+}
+
+.btn-clear {
+    padding: 5px 14px;
+    border-radius: 15px;
+    border: none;
+    background: #ef4444;
+    color: white;
+    cursor: pointer;
+}
+
+/* Align buttons perfectly in center */
+.task-table form {
+    display: flex;
+    justify-content: center;
+}

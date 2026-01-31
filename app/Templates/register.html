@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %} Registration {% endblock title %}
+{% block content %}
+
+<div class="register-box">
+    <div class="register-left">
+
+        <h1>Register</h1>
+        <form method="POST">
+            <div class="register-group">
+                <label for="username">Username</label>
+                <input type="text" name="username" id="username"required>
+            </div>
+            <div class="register-group">
+                <label for="password">Password</label>
+                <input type="password" name="password" id="password"  required >
+            </div>
+            <button type="submit" class="btn-reg">Register</button>
+        </form>
+    </div>
+</div>
+
+
+{% endblock %}

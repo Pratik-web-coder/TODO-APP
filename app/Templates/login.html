@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Login {% endblock title %}
+
+{% block content %}
+<div class="login-card">
+
+    <div class="login-left">
+        <h1>Login to System</h1>
+        <p>Please enter your login information</p>
+
+        <form method="POST">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" name="username" id="username" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" name="password" id="password" required>
+            </div>
+
+            <div class="btn-group">
+                <button type="submit" class="btn">Login</button>
+                <a href="{{ url_for('auth.register') }}" class="register-btn">Register</a>
+            </div>
+        </form>
+    </div>
+    <div class="login-right">
+        <img src="https://www.readz.com/image/8359264.1620928269000/gradient-backgrounds.webp" alt="sorry">
+    </div>
+</div>
+{% endblock %}
